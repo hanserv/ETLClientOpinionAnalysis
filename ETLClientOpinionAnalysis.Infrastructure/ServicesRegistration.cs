@@ -51,6 +51,7 @@ namespace ETLClientOpinionAnalysis.Infrastructure
             services.AddTransient<IDimensionRepository<DimDate>, DateRepository>();
             services.AddTransient<IDimensionRepository<DimProduct>, ProductRepository>();
             services.AddTransient<IDimensionRepository<DimClient>, ClientRepository>();
+            services.AddTransient<IFactOpinionRepository, FactOpinionRepository>();
             #endregion
         }
     }
